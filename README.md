@@ -62,26 +62,38 @@ Raw real-world data is inherently messy. Before any visualization was built, the
 2.Tableau Map & visualizations
   Advanced geospatial analysis showing localized accident hotspots and filter view.
 ! [Tableau Dashboard](tableau_dashboard.png)
-! [Tableau Map Tooltip](
+! [Tableau Map Tooltip](dashboard_map_tooltip_view.png)
 ! [Tableau fatal casualties](tableau_fatal_casualties_filter.png)
 
 3. Excel Processing & Pivot Table
    Inital data preparation , year-on-year (YoY) metrics, andanalysis sheets.
-   ![Excel Dashboard](excel_dashboard.png)
-   ![Excel Data Processing](
-   ![Excel Analysis Sheet](excel_data_analysis_sheet.png)
-   ![Excel YoY Trends](excel_data_analysis_sheet.png)
-   
+! [Excel Dashboard](excel_dashboard.png)
+! [Excel Data Processing](dashboard_map_tooltip_view.png)
+! [Excel Analysis Sheet](excel_data_analysis_sheet.png)
+! [Excel YoY Trends](excel_data_analysis_sheet.png)
+ 
 ## 📂 6. Repository Folder Structure
 
-```text
+⊢ README.md
+⊢ Road_Accident_Querirs.sql
 ⊢ UK_Road_Accident_Dashboard.twb
+⊢ dashboard_map_tooltip_view.png
+⊢ data_processing_pivot_view.png
 ⊢ excel_dashboard.png
 ⊢ excel_data_analysis_sheet.png
 ⊢ excel_yoy-casualty_trends.png
 ⊢ power_bi_dashboard.png
 ⊢ road_accident_dashboard.pbix
-⊢ road_accident_dashboard.pbix
-⊢ road_accident_dashboard.pbix
 ⊢ tableau_dashboard.png
 ⊢ tableau_fatal_casualties_filter.png
+
+  ##  🤝  Connect with Me
+If you have any questions, feedback, or want to discuss data analytics opportunities, feel free ti reach out!
+** Linkdin:**[Shikha Bawra](www.linkedin.com/in/shikha-bawra-72b8793b0)
+** Email :**[shikhabawra@gmail.com](shikhabawra@gmail.com)
+
+
+
+
+
+  
