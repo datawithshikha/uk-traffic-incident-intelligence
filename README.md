@@ -62,13 +62,13 @@ Raw real-world data is inherently messy. Before any visualization was built, the
 2.Tableau Map & visualizations
   Advanced geospatial analysis showing localized accident hotspots and filter view.
 ! [Tableau Dashboard](tableau_dashboard.png)
-! [Tableau Map Tooltip](./dashboard-Screenshots/
+! [Tableau Map Tooltip](
 ! [Tableau fatal casualties](tableau_fatal_casualties_filter.png)
 
 3. Excel Processing & Pivot Table
    Inital data preparation , year-on-year (YoY) metrics, andanalysis sheets.
    ![Excel Dashboard](excel_dashboard.png)
-   ![Excel Data Processing](./Dashboard-Screenshots/
+   ![Excel Data Processing](
    ![Excel Analysis Sheet](excel_data_analysis_sheet.png)
    ![Excel YoY Trends](excel_data_analysis_sheet.png)
    
