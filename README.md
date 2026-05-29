@@ -57,20 +57,20 @@ Raw real-world data is inherently messy. Before any visualization was built, the
 
 1.Power BI Analysis
   Our primary interactive dashboard traking key performance indicators (KPIs) and monthly trends.
-! [power_bi_dashboard](./Dashboard-screenshots/power_bi_dashboard.png)
+! [power_bi_dashboard](power_bi_dashboard.png)
 
 2.Tableau Map & visualizations
   Advanced geospatial analysis showing localized accident hotspots and filter view.
-! [Tableau Dashboard](./dashboard-Screenshots/tableau_dashboard.png)
+! [Tableau Dashboard](tableau_dashboard.png)
 ! [Tableau Map Tooltip](./dashboard-Screenshots/
-! [Tableau fatal casualties](./dashboard-Screenshots/tableau_fatal_casualties_filter.png)
+! [Tableau fatal casualties](tableau_fatal_casualties_filter.png)
 
 3. Excel Processing & Pivot Table
    Inital data preparation , year-on-year (YoY) metrics, andanalysis sheets.
-   ![Excel Dashboard](./Dashboard-Screenshots/excel_dashboard.png)
+   ![Excel Dashboard](excel_dashboard.png)
    ![Excel Data Processing](./Dashboard-Screenshots/
-   ![Excel Analysis Sheet](./Dashboard-Screenshots/excel_data_analysis_sheet.png)
-   ![Excel YoY Trends](./Dashboard-Screenshots/excel_data_analysis_sheet.png)
+   ![Excel Analysis Sheet](excel_data_analysis_sheet.png)
+   ![Excel YoY Trends](excel_data_analysis_sheet.png)
    
 ## 📂 6. Repository Folder Structure
 
